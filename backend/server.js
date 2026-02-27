@@ -54,9 +54,9 @@ app.post("/register", async (req, res) => {
       transporter.sendMail({
         from: '"billsplit" <guiansumbi@gmail.com>',
         to: email,
-        subject: "🎉 Welcome to Bill Split!",
+        subject: "Welcome to Bill Split!",
         html: `
-          <h2>Welcome ${firstname}! 🎉</h2>
+          <h2>Welcome ${firstname}!</h2>
           <p>Congratulations! Your account has been created successfully.</p>
           <p>Please click below to verify your email:</p>
           <a href="${verifyLink}" style="padding:10px 20px;background:#2563eb;color:white;text-decoration:none;border-radius:5px;">Verify My Email</a>
@@ -91,7 +91,7 @@ app.get("/verify/:token", (req, res) => {
     if (result.affectedRows === 0) return res.send("Invalid or expired token.");
 
     res.send(`
-      <h2>Email verified successfully! 🎉</h2>
+      <h2>Email verified successfully!</h2>
       <a href="http://localhost:5173/login">Go to Login</a>
     `);
   });

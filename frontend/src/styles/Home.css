@@ -1,0 +1,62 @@
+.home-container {
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  text-align: center;
+  font-family: Arial, sans-serif;
+
+  /* 🔥 Background image */
+  background-image: url("/homePicture.jpg"); /* from public folder */
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+/* Optional dark overlay for readability */
+.home-container::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.5); /* dark overlay */
+  z-index: 0;
+}
+
+.home-container h1{
+    margin-bottom: 10px;
+    font-weight: 1000;
+    font-size: 50px;
+}
+
+.home-container h3{
+    margin-bottom: 40px;
+    color: rgb(182, 182, 182);
+}
+
+.home-container h1,
+.home-container h3,
+.home-container p{
+  position: relative;
+  z-index: 1;
+}
+
+
+
+/* Style links like buttons */
+.home-container a {
+  text-decoration: none;
+  background: #2563eb;
+  color: white;
+  padding: 10px 20px;
+  margin: 0 10px;
+  border-radius: 8px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.home-container a:hover {
+  background: #1d4ed8;
+}

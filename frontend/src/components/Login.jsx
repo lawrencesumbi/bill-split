@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { Link, useNavigate } from "react-router-dom";
-import "./Login.css";
+import "../styles/Login.css";
 
 const Login = () => {
   const [form, setForm] = useState({ username: "", password: "" });
@@ -34,12 +34,11 @@ const Login = () => {
 
   return (
     <div className="container">
-      <div className="header">
-        <div className="text">Login</div>
-        <div className="underline"></div>
-      </div>
 
       <form className="inputs" onSubmit={handleSubmit}>
+        <div className="header">
+          <div className="text">Login</div>
+        </div>
         <div className="input">
           <label htmlFor="username">Username</label>
           <input
@@ -67,11 +66,13 @@ const Login = () => {
             Login
           </button>
         </div>
+
+        <p>
+          Don't have an account? <Link to="/signup">Sign up here</Link>
+        </p>
       </form>
 
-      <p>
-        Don't have an account? <Link to="/signup">Sign up here</Link>
-      </p>
+      
     </div>
   );
 };
